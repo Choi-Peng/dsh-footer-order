@@ -140,4 +140,4 @@ node scripts/smoke-client.mjs  # client 端:CSS/排序/配对 + 设置界面 + �
 
 ## License
 
-[MIT](./LICENSE)
+[MITNC-1.1](./LICENSE) (MIT + No Capture; source-available, not OSI Open Source)
